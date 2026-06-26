@@ -1,0 +1,6 @@
+daily-legal-digest/
+├── .env.example          # Template for your secrets
+├── .gitignore            # Ignore virtual envs and local secrets
+├── requirements.txt      # Python dependencies
+├── README.md             # Project description (for recruiters)
+└── digest_bot.py         # The main automation script
